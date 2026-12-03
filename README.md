@@ -1,3 +1,4 @@
+![Abdul Hadi - GitHub Profile](assets/GitHub%20banner.png)
 # Hey, I'm Abdul Hadi 👋
 
 ### Computer Science Student | Exploring Agentic AI & Software Development
